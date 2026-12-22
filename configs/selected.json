@@ -1,15 +1,15 @@
 {
   "params": {
-    "q": 75,
+    "q": 95,
     "K": 30,
     "alpha_min": 0.1,
-    "alpha_max": 0.6,
+    "alpha_max": 0.5,
     "beta": 0.8,
     "lambda_": 0.4
   },
-  "config_id": "alpha_max_0p6",
-  "selection_basis": "qualitative_dev",
-  "reason": "Based on the two inspected development examples, alpha_max = 0.6 reduces the unnatural yellow artifact in the Bluetick image while retaining stylized outlines. The other parameter variations show relatively subtle visual differences, so their initial values are retained.",
+  "config_id": "q_95",
+  "selection_basis": "teammate_dev_metrics",
+  "reason": "Selected using development-set quantitative evaluation with balanced ranks for photo similarity, edge preservation, and cartoon style.",
   "source_split": "dev",
   "n_dev": 50,
   "manifest_sha256": "c6b2005f50fd9a2584b894673ca72bbb543ec2c49fb4bc6d1adace390251bbb1",
