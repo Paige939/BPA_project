@@ -1,0 +1,20 @@
+{
+  "params": {
+    "q": 75,
+    "K": 30,
+    "alpha_min": 0.1,
+    "alpha_max": 0.6,
+    "beta": 0.8,
+    "lambda_": 0.4
+  },
+  "config_id": "alpha_max_0p6",
+  "selection_basis": "qualitative_dev",
+  "reason": "Based on the two inspected development examples, alpha_max = 0.6 reduces the unnatural yellow artifact in the Bluetick image while retaining stylized outlines. The other parameter variations show relatively subtle visual differences, so their initial values are retained.",
+  "source_split": "dev",
+  "n_dev": 50,
+  "manifest_sha256": "c6b2005f50fd9a2584b894673ca72bbb543ec2c49fb4bc6d1adace390251bbb1",
+  "source_sha256": "35e24f30a24495536a634e16f82f8da914ec51f33d3d7ed7b9043f587ca8822b",
+  "dev_metadata_sha256": "14c0a5c51824a25015d6f5faa0b5fe695a3c1e06add365e753beeb488c69dbe3",
+  "dev_outputs_sha256": "3cacbbc7ec3832a3afbd7adfd89f4d8a503552d46a7d0c7c717ca44e3ed37cf9",
+  "demo": false
+}

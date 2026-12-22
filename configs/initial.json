@@ -1,0 +1,8 @@
+{
+  "q": 75,
+  "K": 30,
+  "alpha_min": 0.1,
+  "alpha_max": 0.5,
+  "beta": 0.8,
+  "lambda_": 0.4
+}
